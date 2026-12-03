@@ -102,9 +102,10 @@ Hey! I'm **Aditya**, a computer science student who loves building things, solvi
 | Project | Description | Tech |
 |:--|:--|:--|
 | **Mood-Based AI Chatbot** | Mood-adaptive chatbot with different response personas and an interactive Streamlit interface. | Python, LangChain, Streamlit |
-| **RAG Website Data Scraper** | Website content extraction as a foundation for retrieval-augmented generation. | Python, RAG, GenAI |
-| **Traffic Predictor** | Machine learning project focused on traffic prediction. | Python, ML |
-| **AI Detector** | Exploring AI-generated content detection. | AI/ML |
+| **Project LifeLine** | Web-based project focused on a practical solution. | HTML, CSS, JavaScript |
+| **Java Tourist Recommendation** | Tourist recommendation project built using Java. | Java |
+
+> **ML project catalogue:** RAG Website Data Scraper, Traffic Predictor, and AI Detector are maintained in the dedicated [M-L-Projects repository](https://github.com/aditya25bcy10173-a11y/M-L-Projects). They are intentionally not duplicated in this profile's featured-project list.
 | **Project LifeLine** | Web-based project focused on a practical solution. | HTML, CSS, JavaScript |
 | **Java Tourist Recommendation** | Tourist recommendation project built using Java. | Java |
 
