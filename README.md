@@ -122,16 +122,34 @@ I enjoy reading real-world code, tracking down bugs, writing tests, and learning
 ### ✅ Merged Pull Requests
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Merged%20PRs-4-238636?style=for-the-badge&logo=github&logoColor=white" alt="4 merged pull requests"/>
-  <img src="https://img.shields.io/badge/Repository-Kubeflow%20Pipelines-0033AD?style=for-the-badge&logo=kubeflow&logoColor=white" alt="Kubeflow Pipelines"/>
+  <img src="https://img.shields.io/badge/Merged%20PRs-15-238636?style=for-the-badge&logo=github&logoColor=white" alt="15 merged pull requests"/>
+  <img src="https://img.shields.io/badge/Open%20Source-Kubeflow%20Pipelines-0033AD?style=for-the-badge&logo=kubeflow&logoColor=white" alt="Kubeflow Pipelines"/>
 </p>
+
+**Kubeflow Pipelines — 4 merged contributions**
 
 | Pull Request | Contribution |
 |:--|:--|
-| [#16359](https://github.com/kubeflow/pipelines/pull/16359) | Atomically persist pipeline versions as READY |
+| [#16359](https://github.com/kubeflow/pipelines/pull/16359) | Atomically persist pipeline versions as READY — merged December 10, 2026 |
 | [#15996](https://github.com/kubeflow/pipelines/pull/15996) | Shell-quote pip index URLs in install commands |
 | [#15749](https://github.com/kubeflow/pipelines/pull/15749) | Reject boolean values in Kubernetes task timeout |
 | [#15478](https://github.com/kubeflow/pipelines/pull/15478) | Handle unset inputs in ignore-upstream-failure |
+
+**Project documentation and maintenance — 11 merged PRs**
+
+| Repository | Pull Request |
+|:--|:--|
+| [AI-DETECTOR-](https://github.com/adityakumar25bcy10173/AI-DETECTOR-/pull/1) | [#1](https://github.com/adityakumar25bcy10173/AI-DETECTOR-/pull/1) |
+| [M-L-Projects](https://github.com/adityakumar25bcy10173/M-L-Projects/pull/2) | [#2](https://github.com/adityakumar25bcy10173/M-L-Projects/pull/2) |
+| [DeepLeaning_projects](https://github.com/adityakumar25bcy10173/DeepLeaning_projects/pull/1) | [#1](https://github.com/adityakumar25bcy10173/DeepLeaning_projects/pull/1) |
+| [GenAI](https://github.com/adityakumar25bcy10173/GenAI/pull/1) | [#1](https://github.com/adityakumar25bcy10173/GenAI/pull/1) |
+| [data-analysis-project-1](https://github.com/adityakumar25bcy10173/data-analysis-project-1/pull/1) | [#1](https://github.com/adityakumar25bcy10173/data-analysis-project-1/pull/1) |
+| [DL_1-basic-problem](https://github.com/adityakumar25bcy10173/DL_1-basic-problem/pull/1) | [#1](https://github.com/adityakumar25bcy10173/DL_1-basic-problem/pull/1) |
+| [ANN-1-DL-PROJECT](https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT/pull/1) | [#1](https://github.com/adityakumar25bcy10173/ANN-1-DL-PROJECT/pull/1) |
+| [Python libraries notes](https://github.com/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/pull/1) | [#1](https://github.com/adityakumar25bcy10173/Python-libraries-numpy-pandas-seaborn-matplotlib-notes/pull/1) |
+| [Traffic-Predictor-project](https://github.com/adityakumar25bcy10173/Traffic-Predictor-project/pull/1) | [#1](https://github.com/adityakumar25bcy10173/Traffic-Predictor-project/pull/1) |
+| [Email-spam-detector](https://github.com/adityakumar25bcy10173/Email-spam-detector/pull/1) | [#1](https://github.com/adityakumar25bcy10173/Email-spam-detector/pull/1) |
+| [M-L-Projects](https://github.com/adityakumar25bcy10173/M-L-Projects/pull/1) | [#1](https://github.com/adityakumar25bcy10173/M-L-Projects/pull/1) |
 
 ---
 
